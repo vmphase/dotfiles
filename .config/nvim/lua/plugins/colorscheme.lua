@@ -4,6 +4,9 @@ return {
     name = "catppuccin",
     opts = {
       no_italic = true,
+      compile = {
+        enabled = true,
+      },
     },
   },
   {

@@ -18,7 +18,6 @@
 - **Terminal / Shell:** [Windows Terminal](https://github.com/microsoft/terminal) / [Nushell](https://www.nushell.sh/)
 - **Package Manager:** [Scoop](https://scoop.sh/)
 - **Text Editor:** [Neovim](https://neovim.io/) / [Zed](https://zed.dev/)
-- **Browser:** [Firefox](https://www.firefox.com/en/) / [Chrome](https://www.google.com/chrome/)
 
 ---
 
@@ -64,27 +63,6 @@ Copy both files into Zed's config folder, replacing the existing ones to `%APPDA
 
 - [`.config/zed/settings.json`](.config/zed/settings.json)
 - [`.config/zed/keymap.json`](.config/zed/keymap.json)
-
-</details>
-
-<details>
-
-<summary><strong>Firefox</strong></summary><br>
-
-1. Navigate to your default profile folder: `about:profiles`.
-2. Apply the configuration: either replace existing files or drop in the new ones.
-
-- [`.config/firefox/chrome`](.config/firefox/chrome)
-- [`.config/firefox/user.js`](.config/firefox/user.js)
-
----
-
-### Extensions
-
-| Extension     | Description          |
-| ------------- | -------------------- |
-| uBlock Origin | Block Ads & tracking |
-| Dark Reader   | Force-dark theme     |
 
 </details>
 

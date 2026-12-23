@@ -1,6 +1,7 @@
 $env.config.show_banner = false
 $env.PROMPT_COMMAND_RIGHT = ""
 $env.config.history.path = null
+$env.config.status_line.signature = false
 $env.EDITOR = "nvim"
 $env.config.buffer_editor = "nvim"
 

@@ -6,3 +6,24 @@
 --
 -- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
+
+vim.api.nvim_create_autocmd({ "TermOpen", "BufEnter" }, {
+  pattern = "term://*",
+  callback = function(args)
+    vim.bo[args.buf].buflisted = false
+    vim.cmd.startinsert()
+  end,
+})
+
+vim.api.nvim_create_autocmd("TermClose", {
+  pattern = "term://*",
+  callback = function(args)
+    if vim.v.event.status == 0 then
+      vim.schedule(function()
+        if vim.api.nvim_buf_is_valid(args.buf) then
+          vim.api.nvim_buf_delete(args.buf, { force = true })
+        end
+      end)
+    end
+  end,
+})

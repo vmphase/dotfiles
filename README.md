@@ -31,8 +31,8 @@
  
 ```bash
 # core
-scoop install git nu neovim
-scoop install uutils-coreutils eza bat ripgrep fd
+scoop install git nu neovim neovide lazygit
+scoop install uutils-coreutils eza bat ripgrep fd less
 
 # JetBrainsMono Nerd Font
 scoop bucket add nerd-fonts
